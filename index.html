@@ -26,37 +26,86 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&family=Noto+Sans+KR:wght@400;500;700&display=swap">
 
+<!-- BIZ-LD:BEGIN -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "LegalService",
+      "@type": "Service",
       "@id": "https://school.cheongbyeon.co.kr/#center",
       "name": "법률사무소 청변 학교폭력 전담센터",
       "alternateName": "인천 학교폭력 전담센터",
-      "description": "법률사무소 청변의 학교폭력 전담센터. 학교폭력 사안조사부터 학교폭력대책심의위원회, 행정심판·행정소송, 민사 손해배상까지 종합적으로 대응하며, 인천 5개 교육지원청(동부·서부·남부·북부·강화) 학교폭력대책심의위원회 사건 수행 경험을 보유하고 있습니다.",
+      "serviceType": "학교폭력 법률서비스",
+      "description": "법률사무소 청변이 운영하는 학교폭력 전담 법률서비스. 학교폭력 사안조사부터 학교폭력대책심의위원회, 행정심판·행정소송, 민사 손해배상까지 종합적으로 대응하며, 인천 5개 교육지원청(동부·서부·남부·북부·강화) 학교폭력대책심의위원회 사건 수행 경험을 보유하고 있습니다.",
       "url": "https://school.cheongbyeon.co.kr/",
-      "areaServed": "인천광역시",
-      "address": { "@type": "PostalAddress", "streetAddress": "가정로 451, 벨라미센텀시티2차 741호", "addressLocality": "인천광역시 서해구", "addressCountry": "KR" },
-      "telephone": "+82-10-9911-2793",
-      "knowsAbout": ["학교폭력 사안조사","학교폭력대책심의위원회","피해학생 보호조치","가해학생 조치","학교생활기록부 기재·삭제","행정심판","행정소송","집행정지","학교폭력 손해배상","소년보호사건"],
-      "employee": { "@id": "https://school.cheongbyeon.co.kr/#kimsungchan" },
-      "parentOrganization": { "@type": "LegalService", "name": "법률사무소 청변", "url": "https://cheongbyeon.co.kr/" }
+      "areaServed": {
+        "@type": "Country",
+        "name": "대한민국"
+      },
+      "provider": {
+        "@type": "LegalService",
+        "@id": "https://cheongbyeon.co.kr/#office",
+        "name": "법률사무소 청변",
+        "url": "https://cheongbyeon.co.kr/",
+        "image": "https://cheongbyeon.co.kr/og-image.png",
+        "telephone": "+82-10-9911-2793",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressRegion": "인천광역시",
+          "addressLocality": "서해구",
+          "streetAddress": "가정로 451, 벨라미센텀시티2차 741호",
+          "postalCode": "22832"
+        },
+        "hasMap": "https://map.naver.com/p/entry/place/2066065099",
+        "areaServed": {
+          "@type": "Country",
+          "name": "대한민국"
+        }
+      }
     },
     {
       "@type": "Person",
-      "@id": "https://school.cheongbyeon.co.kr/#kimsungchan",
+      "@id": "https://cheongbyeon.co.kr/#kim-sungchan",
       "name": "김성찬",
       "jobTitle": "대표변호사",
-      "worksFor": { "@type": "LegalService", "name": "법률사무소 청변", "url": "https://cheongbyeon.co.kr/" },
-      "memberOf": { "@type": "Organization", "name": "인천광역시교육청 학교폭력 제로센터 법률지원단" },
-      "url": "https://cheongbyeon.co.kr/about.html",
-      "description": "법률사무소 청변 대표변호사. 인천광역시교육청 학교폭력 제로센터 법률지원단 위촉위원으로서 학교폭력 사건에 대한 법률적 조력과 학교폭력 예방교육을 수행하고 있습니다."
+      "image": "https://cheongbyeon.co.kr/%EB%B3%80%ED%98%B8%EC%82%AC_%ED%94%84%EB%A1%9C%ED%95%84.jpg",
+      "url": "https://cheongbyeon.co.kr/about.html#kim",
+      "worksFor": {
+        "@type": "LegalService",
+        "@id": "https://cheongbyeon.co.kr/#office",
+        "name": "법률사무소 청변",
+        "url": "https://cheongbyeon.co.kr/"
+      },
+      "alumniOf": [
+        {
+          "@type": "EducationalOrganization",
+          "name": "인하대학교 법학전문대학원"
+        },
+        {
+          "@type": "EducationalOrganization",
+          "name": "인하대학교 아태물류학부"
+        }
+      ],
+      "knowsAbout": [
+        "학교폭력",
+        "형사",
+        "부동산",
+        "행정"
+      ],
+      "description": "법률사무소 청변 대표변호사. 인천광역시교육청 학교폭력 제로센터 법률지원단 위촉위원, 제12기 인천광역시 시민감사관, 인천지방법원 국선변호인, 인천가정법원 국선보조인, 대법원 국선변호인으로 활동하고 있습니다.",
+      "memberOf": [
+        {
+          "@type": "Organization",
+          "name": "인천광역시교육청 학교폭력 제로센터 법률지원단"
+        }
+      ]
     }
   ]
 }
 </script>
+<!-- BIZ-LD:END -->
 
 <!-- 네이버 검색광고 전환추적 공통 스크립트 -->
 <script type="text/javascript" src="//wcs.naver.net/wcslog.js"></script>
@@ -1212,7 +1261,9 @@ footer .office b{font-weight:700}
   <div class="w">
     <p class="office">
       <b>법률사무소 청변 학교폭력 전담센터</b><br>
-      인천광역시 서해구 가정로 451, 벨라미센텀시티2차 741호 · 상담 010-9911-2793 (24시간)<br>
+      <!-- BIZ-NAP:BEGIN -->
+<a href="https://cheongbyeon.co.kr/index.html#location" style="color:inherit" title="오시는 길">인천광역시 서해구 가정로 451, 벨라미센텀시티2차 741호</a> · 상담 010-9911-2793 (24시간)
+<!-- BIZ-NAP:END --><br>
       대표변호사 김성찬<br>
       광고책임변호사: 김성찬 · 사업자등록번호: 595-78-00598 · <a href="https://cheongbyeon.co.kr/" style="color:var(--band-accent)">법률사무소 청변 홈페이지</a> · <a href="https://cheongbyeon.co.kr/school.html" style="color:var(--band-accent)">청변 학교폭력 소개</a> · <a href="https://cheongbyeon.tistory.com/" style="color:var(--band-accent)">학교폭력 블로그</a>
     </p>
